@@ -73,8 +73,12 @@ runtime that can be versioned, rolled back, and observed like any other cloud-na
 
 ## Tech stack
 
-`Google Cloud Platform` · `Cloud Run Jobs` · `Artifact Registry` · `Cloud Logging` · `JP1/AJS3` ·
+**Cloud & Infra**
+`Google Cloud Platform` · `Cloud Run Jobs` · `Artifact Registry` · `Cloud Logging` · `GCS` · `JP1/AJS3` ·
 `Shell Script` · `Docker` · `GitLab CI/CD` · `Terraform`
+
+**Collaboration & Process**
+`Confluence` · `JIRA` · `Agile` · `Scrum`
 
 ## Status
 
